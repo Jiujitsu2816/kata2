@@ -1,32 +1,30 @@
-### IntelliJ IDEA ###
+### Compilación ###
+target/
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-.kotlin
-
-### Eclipse ###
-.jar
-.class
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+build/
 bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.exe
+*.log
+!.mvn/wrapper/maven-wrapper.jar
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
 
-### VS Code ###
-.vscode/
+### Salidas generadas por los programas ###
+output/
+resultado.txt
+*.db
+!movies.db
 
-### Mac OS ###
+### Sistema operativo / editores ###
 .DS_Store
+Thumbs.db
+.vscode/
